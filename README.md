@@ -6,7 +6,9 @@ In this project ton-compose file deploys a TON node on the host network. Other a
 
 The scheme of connections between containers: 
 
-<img src="img/img1.png" alt="Structure" title="Structure"/>
+<img src="![Screenshot_20240825-003502_Samsung Notes](https://github.com/user-attachments/assets/c3b238b0-60cb-454d-9d44-ea0bc021a532)
+![Screenshot_20240825-003525_Samsung Notes](https://github.com/user-attachments/assets/de806e03-6954-404c-b657-98d14f5d5eb5)
+" alt="recep021682KXdKDRS" title="Default feed for recep021682KXdKDRS"/>
 
 # Starting
 Before start you should write in the ton.env file all config params for a project and style it without backspaces. After that you can start building and deploying project:
