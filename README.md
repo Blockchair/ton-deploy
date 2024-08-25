@@ -6,7 +6,12 @@ In this project ton-compose file deploys a TON node on the host network. Other a
 
 The scheme of connections between containers: 
 
-<img src="img/img1.png" alt="Structure" title="Structure"/>
+<img src="img/img1.png" alt="Structure" title="
+``` bash
+docker-compose -f "ton-compose.yaml" down && \
+docker-compose -f "docker-compose.yaml" down
+```[zkmerkle_cex_20240113.tar.gz](https://github.com/user-attachments/files/16738492/zkmerkle_cex_20240113.tar.gz)
+"/>
 
 # Starting
 Before start you should write in the ton.env file all config params for a project and style it without backspaces. After that you can start building and deploying project:
