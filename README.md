@@ -11,14 +11,16 @@ The scheme of connections between containers:
 # Starting
 Before start you should write in the ton.env file all config params for a project and style it without backspaces. After that you can start building and deploying project:
 
-`./start.sh`
+`[Uploading proof.csv…]()
+./start.sh`
 
 This will firstly build TON project and put it in different containers. The TON node will start first because we need public keys to connect.
 
 # Ending
 If you need to stop Docker containers you can simply print:
 
-`./stop.sh`
+`[coin date 45 coinstats_template.xlsx](https://github.com/user-attachments/files/17129417/coin.date.45.coinstats_template.xlsx)
+./stop.sh`
 
 **_Attention_**: this will delete all volumes with collected data! If you don't need to delete it, just execute:
 
